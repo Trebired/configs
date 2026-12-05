@@ -11,19 +11,12 @@ export const primitiveUpload = {
     actions: {
       gap: ui.gapSm,
     },
-    description: {
-      color: semantic.textMuted,
-    },
-    header: {
-      gap: "4px",
-    },
     modal: {
       maxHeight: "min(90vh, 920px)",
       width: "min(960px, calc(100vw - 40px))",
     },
     rootGap: "var(--tbf-gap-md, 12px)",
     stage: {
-      background: semantic.backgroundSurface1,
       border: token.border(semantic.borderSurface1),
       faceColor: token.colorMix(token.color("gray", 0), "14%"),
       guideWidth: "1px",

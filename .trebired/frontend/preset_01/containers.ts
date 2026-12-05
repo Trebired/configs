@@ -9,8 +9,7 @@ const lineHoverBackground = token.color("gray", 800);
 const focusInset = token.css `calc(-1 * ${token.frontend("focus-ring-width", "2px")})`;
 
 export const containers = defineContainers({
-    "card": {
-      roles: ["card"],
+    "card-01": {
       style: {
         background: semantic.backgroundPage,
         border: hairline,
@@ -52,7 +51,6 @@ export const containers = defineContainers({
       },
     },
     "card-02": {
-      roles: ["card-row"],
       style: {
         background: "transparent",
         border: hairline,
@@ -73,11 +71,11 @@ export const containers = defineContainers({
         "&[role=\"link\"]:focus-visible": { outlineOffset: focusInset },
         "&[aria-disabled=\"true\"]": { cursor: "not-allowed" },
         ":hover": { background: token.color("gray", 900) },
-        "[data-tbf-card-selected=\"true\"]": { background: semantic.backgroundSurface1 },
+        "[data-tbf-excluded=\"true\"]": { opacity: "0.55" },
+        "[data-tbf-selected=\"true\"]": { background: semantic.backgroundSurface1 },
       },
     },
     "card-03": {
-      roles: ["log-line"],
       style: {
         alignItems: "center",
         columnGap: "20px",

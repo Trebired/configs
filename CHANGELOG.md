@@ -4,6 +4,14 @@ All notable changes to `@trebired/configs` will be documented here.
 
 This project follows semantic versioning once published.
 
+## 0.14.0
+
+- The frontend `preset_01` targets `@trebired/frontend` 33.0.0, which removed container roles, and the package requires it as a peer. Its containers claim no roles: `card` is renamed `card-01`, and `card-01`, `card-02` and `card-03` style only what the application passes them by name. `card-02` styles the generic `data-tbf-selected="true"` state, which was `data-tbf-card-selected`, and dims an entry marked `data-tbf-excluded="true"`, which `@trebired/frontend` no longer does itself.
+- The frontend `preset_01` sets `primitives.badge` for the `@trebired/frontend` badge: an ink bubble with page-coloured text and ring, 16px high, set 6px past the corner of a button.
+- The frontend `preset_01` no longer sets `feedback.flash.slots.title` and `slots.description`, which `@trebired/frontend` removed. A flash description is plain muted text now.
+- The frontend `preset_01` sets `feedback.flash.slots.icon.growth` and `maxSize`, so a flash icon grows with the text beside it, from 18px up to 28px.
+- The frontend `preset_01` sets `data.graph.sparkline`, green like the contribution heatmap, for the `@trebired/frontend` sparkline.
+
 ## 0.13.1
 
 - The frontend `preset_01` targets `@trebired/frontend` 32.2.0, which adds the colour picker.

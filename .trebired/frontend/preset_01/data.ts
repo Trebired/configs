@@ -13,6 +13,10 @@ export const data = {
       level3: token.color("green", 600),
       level4: token.color("green", 500),
     },
+    sparkline: {
+      fill: token.colorMix(token.color("green", 500), "22%"),
+      stroke: token.color("green", 500),
+    },
     upload: {
       fill: token.colorMix(token.color("green", 500), "16%"),
       stroke: token.color("green", 400),

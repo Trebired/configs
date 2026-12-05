@@ -46,7 +46,7 @@ Every tool resolves these names through `applyPresets` in `@trebired/utils`. A n
 
 ### Frontend preset_01
 
-`preset_01` is a complete `@trebired/frontend` config: fonts, icon packs, the palette with its dark and light modes, semantic tokens, the touch-target floor, the theme, runtime options, systems, and every token of every package component, motion included. An application adds only its own containers:
+`preset_01` is a complete `@trebired/frontend` config: fonts, icon packs, the palette with its dark and light modes, semantic tokens, the touch-target floor, the theme, runtime options, systems, and every token of every package component, motion included. It also declares three containers: `card-01`, a card with `accent`, `inverse` and `muted` variants; `card-02`, an entry in a list, which styles the `data-tbf-selected` and `data-tbf-excluded` states; and `card-03`, a row with `lead`, `main`, `end`, `fixed`, `text` and `trail` parts. A container styles nothing until the application names it, at each call: `copy_card({ container: "card-01" })`, `select({ itemContainer: "card-02" })`, `logs_view({ container: "card-01", itemContainer: "card-03" })`. An application adds only its own containers:
 
 ```ts
 import { defineConfig } from "@trebired/frontend/config";
@@ -54,7 +54,7 @@ import { defineConfig } from "@trebired/frontend/config";
 import { containers } from "./containers";
 
 export default defineConfig({
-  forVersion: "30.0.0",
+  forVersion: "33.0.0",
   presets: {
     use: ["@trebired/configs/frontend/preset_01"],
   },
@@ -98,7 +98,8 @@ The package has no import entry. Tools read its presets from the `.trebired/<too
 This package does not:
 
 - Own application-specific banned patterns.
-- Own an application's frontend containers. A frontend preset styles the package's components; each application declares its own boxes.
+- Decide which container a component gets. The application names `card-01`, `card-02`, `card-03` or one of its own containers at each call; `@trebired/frontend` maps nothing.
+- Own an application's other frontend containers. Each application declares its own boxes next to the preset's three.
 - Set `forVersion` for an application's frontend config. The application states the `@trebired/frontend` version it targets.
 - Wrap or replace `@trebired/code-discipline`.
 - Ship generated alias maps for consuming repositories.

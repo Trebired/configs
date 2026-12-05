@@ -1,4 +1,5 @@
 import { primitiveActionControl } from "./action_control";
+import { primitiveBadge } from "./badge";
 import { primitiveButton } from "./button";
 import { primitiveChoice } from "./choice";
 import { primitiveDisclosure } from "./disclosure";
@@ -20,6 +21,7 @@ import { primitiveWizard } from "./wizard";
 
 export const primitives = {
   actionControl: primitiveActionControl,
+  badge: primitiveBadge,
   button: primitiveButton,
   choice: primitiveChoice,
   disclosure: primitiveDisclosure,

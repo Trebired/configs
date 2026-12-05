@@ -39,20 +39,14 @@ export const feedback = {
     },
     slotIcon: "currentColor",
     slots: {
-      description: {
-        color: token.color("gray", 400),
-        fontSize: "0.92rem",
-      },
       icon: {
+        growth: "0.4",
+        maxSize: "28px",
         size: "18px",
       },
       progress: {
         color: token.color("gray", 600),
         height: "4px",
-      },
-      title: {
-        color: "currentColor",
-        fontWeight: "400",
       },
     },
   },
